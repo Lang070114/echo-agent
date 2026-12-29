@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="622" viewBox="0 0 1040 622">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="25" y="40" font-family="Arial, Microsoft YaHei, sans-serif" font-size="26" fill="#132f48" font-weight="700" text-anchor="start">相同交互预算下的在线效率</text>
+<text x="27" y="76" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#406493" font-weight="400" text-anchor="start">每行取该任务均值最高的外部对照。动态任务只计变化后的阶段。</text>
+<circle cx="719" cy="70" r="7" fill="#406493"/>
+<text x="735" y="76" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#406493" font-weight="700" text-anchor="start">外部对照</text>
+<circle cx="884" cy="70" r="7" fill="#007966"/>
+<text x="900" y="76" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#007966" font-weight="700" text-anchor="start">ECHO</text>
+<polyline points="165.00,127.00 165.00,587.00" fill="none" stroke="#e1e9ec" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="165.0" y="117" font-family="Arial, Microsoft YaHei, sans-serif" font-size="16" fill="#406493" font-weight="400" text-anchor="middle">0%</text>
+<polyline points="287.00,127.00 287.00,587.00" fill="none" stroke="#e1e9ec" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="287.0" y="117" font-family="Arial, Microsoft YaHei, sans-serif" font-size="16" fill="#406493" font-weight="400" text-anchor="middle">20%</text>
+<polyline points="409.00,127.00 409.00,587.00" fill="none" stroke="#e1e9ec" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="409.0" y="117" font-family="Arial, Microsoft YaHei, sans-serif" font-size="16" fill="#406493" font-weight="400" text-anchor="middle">40%</text>
+<polyline points="531.00,127.00 531.00,587.00" fill="none" stroke="#e1e9ec" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="531.0" y="117" font-family="Arial, Microsoft YaHei, sans-serif" font-size="16" fill="#406493" font-weight="400" text-anchor="middle">60%</text>
+<polyline points="653.00,127.00 653.00,587.00" fill="none" stroke="#e1e9ec" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="653.0" y="117" font-family="Arial, Microsoft YaHei, sans-serif" font-size="16" fill="#406493" font-weight="400" text-anchor="middle">80%</text>
+<polyline points="775.00,127.00 775.00,587.00" fill="none" stroke="#e1e9ec" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="775.0" y="117" font-family="Arial, Microsoft YaHei, sans-serif" font-size="16" fill="#406493" font-weight="400" text-anchor="middle">100%</text>
+<text x="824" y="117" font-family="Arial, Microsoft YaHei, sans-serif" font-size="16" fill="#406493" font-weight="400" text-anchor="start">对照</text>
+<text x="951" y="117" font-family="Arial, Microsoft YaHei, sans-serif" font-size="16" fill="#007966" font-weight="400" text-anchor="start">ECHO</text>
+<text x="26" y="152" font-family="Arial, Microsoft YaHei, sans-serif" font-size="19" fill="#132f48" font-weight="700" text-anchor="start">Lake4</text>
+<polyline points="640.80,146.00 684.96,146.00" fill="none" stroke="#a5c8c5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="640.8" cy="146" r="7" fill="#406493"/>
+<circle cx="684.9639999999999" cy="146" r="7" fill="#007966"/>
+<text x="824" y="152" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#406493" font-weight="400" text-anchor="start">78.0%</text>
+<text x="951" y="152" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#007966" font-weight="700" text-anchor="start">85.2%</text>
+<text x="26" y="194" font-family="Arial, Microsoft YaHei, sans-serif" font-size="19" fill="#132f48" font-weight="700" text-anchor="start">Lake8</text>
+<polyline points="458.63,188.00 617.19,188.00" fill="none" stroke="#a5c8c5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="458.6336666666666" cy="188" r="7" fill="#406493"/>
+<circle cx="617.193" cy="188" r="7" fill="#007966"/>
+<text x="824" y="194" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#406493" font-weight="400" text-anchor="start">48.1%</text>
+<text x="951" y="194" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#007966" font-weight="700" text-anchor="start">74.1%</text>
+<text x="26" y="236" font-family="Arial, Microsoft YaHei, sans-serif" font-size="19" fill="#132f48" font-weight="700" text-anchor="start">Cliff</text>
+<polyline points="647.70,230.00 686.62,230.00" fill="none" stroke="#a5c8c5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="647.7020320666666" cy="230" r="7" fill="#406493"/>
+<circle cx="686.6177832" cy="230" r="7" fill="#007966"/>
+<text x="824" y="236" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#406493" font-weight="400" text-anchor="start">79.1%</text>
+<text x="951" y="236" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#007966" font-weight="700" text-anchor="start">85.5%</text>
+<text x="26" y="278" font-family="Arial, Microsoft YaHei, sans-serif" font-size="19" fill="#132f48" font-weight="700" text-anchor="start">Wind</text>
+<polyline points="563.53,272.00 657.96,272.00" fill="none" stroke="#a5c8c5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="563.5333333333333" cy="272" r="7" fill="#406493"/>
+<circle cx="657.95625" cy="272" r="7" fill="#007966"/>
+<text x="824" y="278" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#406493" font-weight="400" text-anchor="start">65.3%</text>
+<text x="951" y="278" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#007966" font-weight="700" text-anchor="start">80.8%</text>
+<text x="26" y="320" font-family="Arial, Microsoft YaHei, sans-serif" font-size="19" fill="#132f48" font-weight="700" text-anchor="start">Taxi</text>
+<polyline points="604.28,314.00 623.97,314.00" fill="none" stroke="#a5c8c5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="604.2787916666666" cy="314" r="7" fill="#406493"/>
+<circle cx="623.9741666666666" cy="314" r="7" fill="#007966"/>
+<text x="824" y="320" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#406493" font-weight="400" text-anchor="start">72.0%</text>
+<text x="951" y="320" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#007966" font-weight="700" text-anchor="start">75.2%</text>
+<text x="26" y="362" font-family="Arial, Microsoft YaHei, sans-serif" font-size="19" fill="#132f48" font-weight="700" text-anchor="start">KeyDoor</text>
+<polyline points="289.01,356.00 687.36,356.00" fill="none" stroke="#a5c8c5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="289.0079166666667" cy="356" r="7" fill="#406493"/>
+<circle cx="687.3633333333332" cy="356" r="7" fill="#007966"/>
+<text x="824" y="362" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#406493" font-weight="400" text-anchor="start">20.3%</text>
+<text x="951" y="362" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#007966" font-weight="700" text-anchor="start">85.6%</text>
+<text x="26" y="404" font-family="Arial, Microsoft YaHei, sans-serif" font-size="19" fill="#132f48" font-weight="700" text-anchor="start">Maze</text>
+<polyline points="236.93,398.00 678.02,398.00" fill="none" stroke="#a5c8c5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="236.92577506666666" cy="398" r="7" fill="#406493"/>
+<circle cx="678.0235521666666" cy="398" r="7" fill="#007966"/>
+<text x="824" y="404" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#406493" font-weight="400" text-anchor="start">11.8%</text>
+<text x="951" y="404" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#007966" font-weight="700" text-anchor="start">84.1%</text>
+<text x="26" y="446" font-family="Arial, Microsoft YaHei, sans-serif" font-size="19" fill="#132f48" font-weight="700" text-anchor="start">Wall</text>
+<polyline points="643.35,440.00 723.77,440.00" fill="none" stroke="#a5c8c5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="643.3450541999999" cy="440" r="7" fill="#406493"/>
+<circle cx="723.7701666666667" cy="440" r="7" fill="#007966"/>
+<text x="824" y="446" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#406493" font-weight="400" text-anchor="start">78.4%</text>
+<text x="951" y="446" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#007966" font-weight="700" text-anchor="start">91.6%</text>
+<text x="26" y="488" font-family="Arial, Microsoft YaHei, sans-serif" font-size="19" fill="#132f48" font-weight="700" text-anchor="start">Open</text>
+<polyline points="635.19,482.00 730.04,482.00" fill="none" stroke="#a5c8c5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="635.188" cy="482" r="7" fill="#406493"/>
+<circle cx="730.0429999999999" cy="482" r="7" fill="#007966"/>
+<text x="824" y="488" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#406493" font-weight="400" text-anchor="start">77.1%</text>
+<text x="951" y="488" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#007966" font-weight="700" text-anchor="start">92.6%</text>
+<text x="26" y="530" font-family="Arial, Microsoft YaHei, sans-serif" font-size="19" fill="#132f48" font-weight="700" text-anchor="start">Close</text>
+<polyline points="686.15,524.00 755.97,524.00" fill="none" stroke="#a5c8c5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="686.1501124666667" cy="524" r="7" fill="#406493"/>
+<circle cx="755.9747893" cy="524" r="7" fill="#007966"/>
+<text x="824" y="530" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#406493" font-weight="400" text-anchor="start">85.4%</text>
+<text x="951" y="530" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#007966" font-weight="700" text-anchor="start">96.9%</text>
+<text x="26" y="572" font-family="Arial, Microsoft YaHei, sans-serif" font-size="19" fill="#132f48" font-weight="700" text-anchor="start">Shift</text>
+<polyline points="648.42,566.00 726.82,566.00" fill="none" stroke="#a5c8c5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="648.4182249333332" cy="566" r="7" fill="#406493"/>
+<circle cx="726.8235602999999" cy="566" r="7" fill="#007966"/>
+<text x="824" y="572" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#406493" font-weight="400" text-anchor="start">79.2%</text>
+<text x="951" y="572" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#007966" font-weight="700" text-anchor="start">92.1%</text>
+</svg>

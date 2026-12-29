@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="356" viewBox="0 0 1080 356">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="25" y="39" font-family="Arial, Microsoft YaHei, sans-serif" font-size="26" fill="#132f48" font-weight="700" text-anchor="start">从绕路到直行</text>
+<text x="1050" y="38" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#406493" font-weight="400" text-anchor="end">Open   /   ECHO   /   seed 30</text>
+<text x="33" y="85" font-family="Arial, Microsoft YaHei, sans-serif" font-size="21" fill="#406493" font-weight="700" text-anchor="start">沿用旧路   ·   17 步</text>
+<circle cx="42" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="73" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="104" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="135" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="166" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="197" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="228" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="259" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="290" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="321" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="42" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="73" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="104" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="135" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="166" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="197" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="228" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="259" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="290" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="321" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="42" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="73" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="104" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="135" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="166" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="197" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="228" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="259" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="290" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="321" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="42" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="73" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="104" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="135" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="166" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="197" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="228" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="259" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="290" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="321" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="42" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="73" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="104" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="135" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="166" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="197" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="228" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="259" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="290" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="321" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="42" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="73" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="104" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="135" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="166" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="197" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="228" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="259" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="290" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="321" cy="275" r="3" fill="#bdcdd7"/>
+<polyline points="181.50,136.00 181.50,166.00" fill="none" stroke="#132f48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="181.50,167.00 181.50,197.00" fill="none" stroke="#132f48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="181.50,198.00 181.50,228.00" fill="none" stroke="#132f48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="181.5" cy="234" r="2.6" fill="#d6a16d"/>
+<circle cx="181.5" cy="244" r="2.6" fill="#d6a16d"/>
+<circle cx="181.5" cy="254" r="2.6" fill="#d6a16d"/>
+<polyline points="181.50,260.00 181.50,290.00" fill="none" stroke="#132f48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="42.00,244.00 73.00,244.00 104.00,244.00 104.00,213.00 135.00,213.00 135.00,182.00 135.00,151.00 166.00,151.00 166.00,120.00 197.00,120.00 228.00,120.00 228.00,151.00 259.00,151.00 290.00,151.00 321.00,151.00 321.00,182.00 321.00,213.00 321.00,244.00" fill="none" stroke="#406493" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="42" cy="244" r="12" fill="#406493"/>
+<text x="42" y="249" font-family="Arial, Microsoft YaHei, sans-serif" font-size="14" fill="white" font-weight="700" text-anchor="middle">S</text>
+<circle cx="321" cy="244" r="12" fill="#406493"/>
+<text x="321" y="249" font-family="Arial, Microsoft YaHei, sans-serif" font-size="14" fill="white" font-weight="700" text-anchor="middle">G</text>
+<text x="33" y="326" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#132f48" font-weight="400" text-anchor="start">回合结束于第 3,234 步</text>
+<text x="388" y="85" font-family="Arial, Microsoft YaHei, sans-serif" font-size="21" fill="#be542e" font-weight="700" text-anchor="start">首次穿门   ·   11 步</text>
+<circle cx="397" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="428" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="459" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="490" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="521" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="552" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="583" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="614" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="645" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="676" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="397" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="428" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="459" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="490" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="521" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="552" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="583" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="614" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="645" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="676" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="397" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="428" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="459" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="490" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="521" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="552" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="583" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="614" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="645" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="676" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="397" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="428" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="459" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="490" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="521" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="552" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="583" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="614" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="645" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="676" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="397" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="428" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="459" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="490" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="521" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="552" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="583" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="614" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="645" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="676" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="397" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="428" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="459" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="490" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="521" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="552" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="583" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="614" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="645" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="676" cy="275" r="3" fill="#bdcdd7"/>
+<polyline points="536.50,136.00 536.50,166.00" fill="none" stroke="#132f48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="536.50,167.00 536.50,197.00" fill="none" stroke="#132f48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="536.50,198.00 536.50,228.00" fill="none" stroke="#132f48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="536.5" cy="234" r="2.6" fill="#d6a16d"/>
+<circle cx="536.5" cy="244" r="2.6" fill="#d6a16d"/>
+<circle cx="536.5" cy="254" r="2.6" fill="#d6a16d"/>
+<polyline points="536.50,260.00 536.50,290.00" fill="none" stroke="#132f48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="397.00,244.00 428.00,244.00 459.00,244.00 490.00,244.00 521.00,244.00 552.00,244.00 552.00,213.00 583.00,213.00 614.00,213.00 645.00,213.00 676.00,213.00 676.00,244.00" fill="none" stroke="#be542e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="397" cy="244" r="12" fill="#be542e"/>
+<text x="397" y="249" font-family="Arial, Microsoft YaHei, sans-serif" font-size="14" fill="white" font-weight="700" text-anchor="middle">S</text>
+<circle cx="676" cy="244" r="12" fill="#be542e"/>
+<text x="676" y="249" font-family="Arial, Microsoft YaHei, sans-serif" font-size="14" fill="white" font-weight="700" text-anchor="middle">G</text>
+<text x="388" y="326" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#132f48" font-weight="400" text-anchor="start">回合结束于第 3,245 步</text>
+<text x="743" y="85" font-family="Arial, Microsoft YaHei, sans-serif" font-size="21" fill="#007966" font-weight="700" text-anchor="start">走完最短路   ·   9 步</text>
+<circle cx="752" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="783" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="814" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="845" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="876" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="907" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="938" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="969" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="1000" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="1031" cy="120" r="3" fill="#bdcdd7"/>
+<circle cx="752" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="783" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="814" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="845" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="876" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="907" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="938" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="969" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="1000" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="1031" cy="151" r="3" fill="#bdcdd7"/>
+<circle cx="752" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="783" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="814" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="845" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="876" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="907" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="938" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="969" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="1000" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="1031" cy="182" r="3" fill="#bdcdd7"/>
+<circle cx="752" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="783" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="814" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="845" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="876" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="907" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="938" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="969" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="1000" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="1031" cy="213" r="3" fill="#bdcdd7"/>
+<circle cx="752" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="783" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="814" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="845" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="876" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="907" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="938" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="969" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="1000" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="1031" cy="244" r="3" fill="#bdcdd7"/>
+<circle cx="752" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="783" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="814" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="845" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="876" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="907" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="938" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="969" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="1000" cy="275" r="3" fill="#bdcdd7"/>
+<circle cx="1031" cy="275" r="3" fill="#bdcdd7"/>
+<polyline points="891.50,136.00 891.50,166.00" fill="none" stroke="#132f48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="891.50,167.00 891.50,197.00" fill="none" stroke="#132f48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="891.50,198.00 891.50,228.00" fill="none" stroke="#132f48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="891.5" cy="234" r="2.6" fill="#d6a16d"/>
+<circle cx="891.5" cy="244" r="2.6" fill="#d6a16d"/>
+<circle cx="891.5" cy="254" r="2.6" fill="#d6a16d"/>
+<polyline points="891.50,260.00 891.50,290.00" fill="none" stroke="#132f48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="752.00,244.00 783.00,244.00 814.00,244.00 845.00,244.00 876.00,244.00 907.00,244.00 938.00,244.00 969.00,244.00 1000.00,244.00 1031.00,244.00" fill="none" stroke="#007966" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="752" cy="244" r="12" fill="#007966"/>
+<text x="752" y="249" font-family="Arial, Microsoft YaHei, sans-serif" font-size="14" fill="white" font-weight="700" text-anchor="middle">S</text>
+<circle cx="1031" cy="244" r="12" fill="#007966"/>
+<text x="1031" y="249" font-family="Arial, Microsoft YaHei, sans-serif" font-size="14" fill="white" font-weight="700" text-anchor="middle">G</text>
+<text x="743" y="326" font-family="Arial, Microsoft YaHei, sans-serif" font-size="18" fill="#132f48" font-weight="400" text-anchor="start">回合结束于第 3,567 步</text>
+</svg>
